@@ -51,7 +51,7 @@ LABELS = {"entry_id": "ID", "volume": "Band", "page": "PDF-S.", "municipality": 
           "occupation_raw": "Beruf", "origin_raw": "Ort/Zusatz", "street_raw": "Strasse", "building_no": "Nr.",
           "phone_flag": "Tel.", "entry_type": "Typ", "parse_confidence": "Konfidenz", "qa_flags": "Hinweise",
           "heading": "Rubrik", "text": "Gelesene Zeile", "telefon": "Telefonbuch",
-          "other_volume": "Anderer Band", "authority": "Normdaten (ungeprüft)", "zeitreise": "Karte damals"}
+          "other_volume": "Anderer Band", "authority": "Normdaten", "zeitreise": "Karte damals"}
 
 QA = {"surname_split": "Familienname vom Allianznamen getrennt",
       "street_rare": "Strasse nur einmal im Band",
@@ -379,7 +379,7 @@ function cell(k, col, v, r) {
     const links = [hls ? `<a href="https://hls-dhs-dss.ch/de/articles/${esc(hls)}/" target="_blank" rel="noopener">HLS</a>` : '',
       qid ? `<a href="https://www.wikidata.org/wiki/${esc(qid)}" target="_blank" rel="noopener">Wikidata</a>` : '',
       gnd ? `<a href="https://d-nb.info/gnd/${esc(gnd)}" target="_blank" rel="noopener">GND</a>` : ''].filter(Boolean).join(' · ');
-    return `<td class="wide" title="${esc(field + (note ? ' · ' + note : ''))}">${esc(label)} <small>${esc(life)}</small> · ${links} <span class="pill ${tier === 'wahrscheinlich' ? 'high' : 'medium'}" title="ungeprüfter Kandidat">${esc(tier)}</span></td>`;
+    return `<td class="wide" title="${esc(field + (note ? ' · ' + note : ''))}">${esc(label)} <small>${esc(life)}</small> · ${links} <span class="pill ${tier === 'geprüft' ? 'high' : 'medium'}" title="${tier === 'geprüft' ? 'am HLS-Artikel geprüft' : 'ungeprüfter Kandidat'}">${esc(tier)}${tier === 'geprüft' ? '' : ', ungeprüft'}</span></td>`;
   }
   if (col === 'zeitreise') {
     const g = GEO[r[d.cols.indexOf('municipality')] + '|' + r[d.cols.indexOf('street_key')]] || GEO[r[d.cols.indexOf('municipality')] + '|'];

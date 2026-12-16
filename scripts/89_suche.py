@@ -74,7 +74,7 @@ def links_of(r: dict) -> tuple[list, list]:
     links, _ = site_search.std_links({"telefon": r.get("telefon", "")})
     if r.get("authority"):
         tier, label, life, hls, qid, gnd, field, note = (r["authority"].split("|") + [""] * 8)[:8]
-        what = " · ".join(x for x in (life, field.replace("/", " · "), note, f"{tier}, ungeprüft") if x)
+        what = " · ".join(x for x in (life, field.replace("/", " · "), note, tier if tier == "geprüft" else f"{tier}, ungeprüft") if x)
         if qid:
             links.append(["wd", label or qid, f"https://www.wikidata.org/wiki/{qid}", f"{what} · Wikidata"])
         if hls:

@@ -2,9 +2,8 @@
 
     python scripts/convert.py
 
-Schreibt data/csv/04_entries.csv (Einwohner), 04_berufe.csv (Berufsregister), 03_sections.csv
-(welche Seiten in welchen Teil und welche Gemeinde gehen) und 10_authority_links.csv (leer:
-Normdaten verknüpft «Vernetzte Schweiz» über die Einheiten, nicht dieses Repo).
+Schreibt data/csv/04_entries.csv (Einwohner), 04_berufe.csv (Berufsregister) und 03_sections.csv
+(welche Seiten in welchen Teil und welche Gemeinde gehen). 10_authority_links.csv schreibt 83_geprueft.py.
 
 Nicht übernommen: Inserate, Vorspann, Behörden-, Vereins- und Reglementsseiten.
 """
@@ -27,11 +26,6 @@ FIELDS = [
     "civil_status", "relation", "occupation_raw", "origin_raw", "origin_canton", "address_seq",
     "address_role", "street_raw", "building_no", "phone_flag", "heading", "parse_method",
     "parse_confidence", "residual", "text", "municipality", "qa_flags",
-]
-AUTH_FIELDS = [
-    "entry_id", "kind", "volume", "surname", "forename", "occupation", "origin", "qid", "label", "birth",
-    "death", "hls_id", "gnd", "wd_description", "wd_occupations", "evidence", "score", "n_candidates",
-    "tier", "hls_origins", "hls_head", "hls_check",
 ]
 METHOD = "qwen3.8-27b, Bild 2x"
 
@@ -160,9 +154,50 @@ def own_surname(r: dict) -> str:
     return sn
 
 
+NOT_ALLIANCE = re.compile(r"^(Söhne|Gebr\w*\.?|Geschwister|Erben|Wwe?\.?|Witwe|Frau|Frl\.?|Vater|Sohn)$")
+
+
+def name_vocabulary(rows: list[dict]) -> Counter:
+    """Wort → wie viel häufiger es Familienname ist als Vorname; aus den Zeilen ohne Strich, die beide Felder sicher nennen."""
+    vocab = Counter()
+    for r in rows:
+        if r["dash_prefix"] == "1":
+            continue
+        for w in {r["surname"].strip(), r["alliance_name"].strip()} - {""}:
+            vocab[w] += 1
+        if first := re.split(r"[\s,]+", r["forename"].strip())[0]:
+            vocab[first] -= 1
+    return vocab
+
+
+def own_alliance(r: dict, vocab: Counter) -> tuple[str, str]:
+    """Allianzname und Vorname einer Zeile mit Strich. Der Strich steht nur für den Familiennamen: nach «Brunner-Leuenberger,
+    Anton» heisst «— Ehrsam, Ww.» Brunner-Ehrsam und «— Xaver» nur Brunner. Das Modell hat dort den Allianznamen der Zeile
+    darüber geerbt; er gilt nur, wenn er in der eigenen Zeile steht (Seitenbild 1910 S. 7, geprüft 16.12.2026)."""
+    alliance, forename = r["alliance_name"].strip(), r["forename"].strip()
+    if r["dash_prefix"] != "1" or not DASH.match(r["text"]):
+        return alliance, forename
+    printed = alliance and re.search(rf"(?<!\w){re.escape(alliance)}(?!\w)", r["text"].split(",")[0])
+    if not printed:
+        alliance = ""
+        parts = [p.strip() for p in re.sub(r"^\s*(?:[—–-]\s*)+", "", r["text"]).split(",")]
+        word, rest = parts[0], parts[1] if len(parts) > 1 else ""
+        # Das Wort steht vor dem Vornamen: im Vornamenfeld («Moser, Erich») oder nur im Text («-Willi, Kaspar Jos.»).
+        # «— -Ruesch, Wwe.» ist durch den Bindestrich eindeutig, ausser der Vorname selbst trägt ihn («— -Walter»).
+        before = forename.startswith(word + ",") or (forename and word != forename and rest.startswith(forename))
+        hyphen = bool(re.match(r"^\s*[—–]\s*-\s*\w", r["text"])) and word.strip(".") != forename.strip(".")
+        plain = re.fullmatch(r"[A-ZÄÖÜ][\w-]+", word) and not NOT_ALLIANCE.match(word)
+        if plain and (hyphen or before and vocab[word] >= 0):
+            alliance = word
+    if alliance and re.match(rf"-?{re.escape(alliance)},", forename):
+        forename = forename.split(",", 1)[1].strip()
+    return alliance, forename
+
+
 def convert(volume: str) -> tuple[list[dict], Counter]:
     rows = list(csv.DictReader(open(QWEN / volume / "entries.csv", encoding="utf-8")))
     pages = Counter(int(r["page"]) for r in rows)
+    vocab = name_vocabulary(rows)
     out, stats = [], Counter()
     for r in rows:
         page, seq = int(r["page"]), int(r["seq"])
@@ -177,6 +212,7 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
             stats["Kopf oder Behörde"] += 1
             continue
         surname = own_surname(r)
+        alliance, forename = own_alliance(r, vocab)
         if not surname:
             stats["ohne Familienname"] += 1
             continue
@@ -189,14 +225,14 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
         if m and not number:  # «Bruggerstrasse 25» ohne Nummernfeld
             street, number = m.group(1).strip(), m.group(2).replace(" ", "")
         flags = [f for f in r["qa_flags"].split(";") if f]
-        firm = bool(FIRM.search(f"{surname} {r['forename']} {r['text'][:60]}")) and not WIDOW.search(r["text"])
+        firm = bool(FIRM.search(f"{surname} {forename} {r['text'][:60]}")) and not WIDOW.search(r["text"])
         out.append({
             "entry_id": f"{volume}-{sec}-{page:03d}-{seq:03d}", "volume": volume, "page": page,
             "section": sec, "line_from": seq, "line_to": seq,
             "entry_type": "firma" if firm else "person", "citizen_flag": "",
             "dash_prefix": r["dash_prefix"], "surname": surname,
             "surname_inherited": "1" if r["dash_prefix"] == "1" and DASH.match(r["text"]) else "",
-            "alliance_name": r["alliance_name"], "maiden_name": "", "forename": r["forename"].strip(" ."),
+            "alliance_name": alliance, "maiden_name": "", "forename": forename.strip(" ."),
             "title": r["title"], "civil_status": r["civil_status"], "relation": "",
             "occupation_raw": r["occupation"], "origin_raw": r["origin"], "origin_canton": "",
             "address_seq": "1", "address_role": "", "street_raw": street, "building_no": number,
@@ -227,8 +263,7 @@ def main() -> None:
     CSV.mkdir(parents=True, exist_ok=True)
     for name, rows, fields in (("04_entries.csv", entries, FIELDS), ("04_berufe.csv", berufe, FIELDS),
                                ("03_sections.csv", sections,
-                                ["volume", "section", "page_from", "page_to", "municipality", "from_seq"]),
-                               ("10_authority_links.csv", [], AUTH_FIELDS)):
+                                ["volume", "section", "page_from", "page_to", "municipality", "from_seq"])):
         with open(CSV / name, "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=fields)
             w.writeheader()

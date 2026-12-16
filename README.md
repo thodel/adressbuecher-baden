@@ -26,7 +26,8 @@ Telefonbüchern und den anderen Adressbüchern verknüpft werden.
   - `telefon.csv` (`scripts/80_telefon.py --vs …`): Einträge mit ☎ → PTT-Telefonbuch (gedruckte Nummer + Name,
     sonst Verknüpfung von Vernetzte Schweiz), mit Link auf die Person und das Seitenbild; Commit in `telefon_source.txt`.
   - `baende.csv` (`scripts/81_baende.py`): dieselbe Person im anderen Band.
-  - `normdaten.csv` (`scripts/82_normdaten.py --vs …`): ungeprüfte Kandidaten aus HLS und Wikidata.
+  - `normdaten.csv` (`scripts/82_normdaten.py --vs …`): geprüfte Verknüpfungen (aus `10_authority_links.csv`) und
+    ungeprüfte Kandidaten aus HLS und Wikidata; die Stufe sagt, was es ist.
   - `geo/` (`scripts/10_geo.py`): Strassen nach OpenStreetMap (Nominatim, Cache in `geo/nominatim_cache.json`), Gemeinden aus den Telefonbuch-Daten.
   - Je Zeile ausserdem ein Link auf die Siegfriedkarte des Jahres (swisstopo Zeitreise).
 - Flags von der Seite: CSV exportieren, `python scripts/91_merge_flags.py <datei.csv>`, committen;
@@ -43,8 +44,13 @@ Spalten `municipality` (Gemeinde zum Stand 1914) und `qa_flags`.
 - `data/csv/03_sections.csv`: welche Seiten in welchen Teil gehen, und ab welcher Stelle welche
   Gemeinde gilt.
 - `data/csv/00_volumes.csv`: die Bände mit Prüfsumme des PDFs.
-- `data/csv/10_authority_links.csv`: leer. Normdaten (Wikidata, HLS, GND) verknüpft «Vernetzte
-  Schweiz» über die Personen, nicht dieses Repo.
+- `data/csv/32_hls_check.csv`: Urteile über Personen (bestätigt, plausibel, falsch), jede am HLS-Artikel gelesen, mit Grund.
+- `data/csv/10_authority_links.csv`: daraus mit `python scripts/83_geprueft.py --vs …`, die geprüften Verknüpfungen
+  mit Wikidata, HLS und GND; «Vernetzte Schweiz» übernimmt sie.
+- `data/csv/33_paare.csv`: dieselbe Person 1900 und 1910, mit `python scripts/84_paare.py` aus `web/baende.csv` (Vorname und
+  Beruf oder Allianzname stimmen); «Vernetzte Schweiz» bündelt damit über die zehn Jahre. Am 16.12.2026 am Text der
+  Einträge durchgesehen, nicht am Seitenbild: von 94 Paaren der Stufe «wahrscheinlich» war eines falsch (Witwe, seither
+  ausgeschlossen) und eines unsicher (Meier, Briefträger); von 40 «sicheren» war keines falsch.
 - `data/qwen/<Jahr>/`: die Lesung, wie sie vom Modell kam (`entries.csv`, je Seite `pages.csv`).
 
 `python scripts/convert.py` erzeugt `data/csv/` aus `data/qwen/`; `python -m unittest discover -s tests`
@@ -57,6 +63,8 @@ prüft Ort- und Gemeindezuordnung.
   Telefon). Alle Seiten endeten sauber.
 - **Stichprobe, von Hand am Seitenbild:** Baden 1900 154 von 161 Einträgen voll korrekt (96 %),
   Baden 1910 127 von 136 (93 %). «Voll korrekt» heisst: Text zeichengenau und Felder richtig getrennt.
+- **Allianznamen nach einem Strich:** Das Modell erbte in Zeilen wie «— Nathan, Charles E. L.» nach «Brown-Kronmeier»
+  den Allianznamen der Zeile darüber. `convert.py` nimmt seit 16.12.2026 nur noch den Namen der eigenen Zeile.
 - Keine Nachkorrektur. `qa_flags` markiert Verdachtsfälle (seltene Strasse, Trennstrich,
   zusammengesetzter Name); solche Einträge haben `parse_confidence = medium`.
 
