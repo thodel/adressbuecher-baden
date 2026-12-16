@@ -277,7 +277,7 @@ __CITYBAR__
         <h2>Verknüpfungen</h2>
         <ul>
           <li><b>Anderer Band:</b> __NOTHER__ Einträge sind automatisch mit derselben Person im anderen Band verbunden (gleicher Familienname, passender Vorname, dazu Beruf, Strasse, Allianzname); mehrdeutige Fälle bleiben offen.</li>
-          <li><b>Normdaten:</b> __NAUTH__ Einträge haben einen <b>ungeprüften</b> Kandidaten aus dem HLS bzw. Wikidata (Person mit Bezug zur Gemeinde, lebte im Jahr des Bandes, Name und Vorname passen, Beruf passt zum Feld oder der Name ist selten).</li>
+          <li><b>Normdaten:</b> __NAUTHOK__ Einträge sind mit einer Person in HLS, Wikidata und GND verknüpft, jede von Hand <b>geprüft</b> (am HLS-Artikel, wo es einen gibt); weitere __NAUTH__ haben einen <b>ungeprüften</b> Kandidaten (Person mit Bezug zur Gemeinde, lebte im Jahr des Bandes, Name und Vorname passen, Beruf passt zum Feld oder der Name ist selten).</li>
           <li><b>Karte damals:</b> Link auf die Siegfriedkarte des Jahres (swisstopo Zeitreise) an der Strasse, sonst an der Gemeinde. Dazu die <a href="karte.html">Karte</a> aller Einträge.</li>
         </ul>
         <h2>Seitenbilder</h2>
@@ -308,7 +308,7 @@ __FSPANEL__
   <button class="btn" id="clear">Flags löschen</button>
   <span class="sub">Danach: <code>python scripts/91_merge_flags.py &lt;datei.csv&gt;</code> und committen.</span>
 </div>
-<p class="legend"><b>Konfidenz</b>: high = keine Auffälligkeit, medium = ein Hinweis spricht für Prüfung (seltene Strasse, Trennstrich, unleserlich, getrennter Familienname) · <b>Hinweise</b>: automatische Markierungen, keine Korrekturen (Maus darüber für Erklärung) · <b>Gemeinde</b> anklicken filtert · <b>☏</b> = Telefon genannt · <b>Telefonbuch</b>: passender Eintrag im PTT-Telefonbuch, Link auf die Person bei Vernetzte Schweiz und aufs Seitenbild; «nummer» = gleiche Nummer und Name, «name» = einzige Person mit Name und Vorname, sonst die Stufe der Verknüpfung von Vernetzte Schweiz · <b>Anderer Band</b>: dieselbe Person im anderen Band (automatisch, Stufe) · <b>Normdaten</b>: ungeprüfte Kandidaten aus HLS und Wikidata · <b>Karte damals</b>: Siegfriedkarte des Jahres bei swisstopo · <b>✓</b> = Flag schon im Repo</p>
+<p class="legend"><b>Konfidenz</b>: high = keine Auffälligkeit, medium = ein Hinweis spricht für Prüfung (seltene Strasse, Trennstrich, unleserlich, getrennter Familienname) · <b>Hinweise</b>: automatische Markierungen, keine Korrekturen (Maus darüber für Erklärung) · <b>Gemeinde</b> anklicken filtert · <b>☏</b> = Telefon genannt · <b>Telefonbuch</b>: passender Eintrag im PTT-Telefonbuch, Link auf die Person bei Vernetzte Schweiz und aufs Seitenbild; «nummer» = gleiche Nummer und Name, «name» = einzige Person mit Name und Vorname, sonst die Stufe der Verknüpfung von Vernetzte Schweiz · <b>Anderer Band</b>: dieselbe Person im anderen Band (automatisch, Stufe) · <b>Normdaten</b>: HLS, Wikidata, GND; «geprüft» = von Hand geprüft, sonst ungeprüfter Kandidat · <b>Karte damals</b>: Siegfriedkarte des Jahres bei swisstopo · <b>✓</b> = Flag schon im Repo</p>
 <div class="wrap"><table id="t"><thead></thead><tbody></tbody></table><button class="more" id="more" hidden>weitere Zeilen zeigen</button></div>
 <footer>Daten CC0 1.0 · Code MIT · Quelle für <a href="https://thodel.github.io/vernetzte-schweiz/">Vernetzte Schweiz 1860–1914</a></footer>
 <div id="toast" hidden></div>
@@ -513,7 +513,8 @@ def main() -> None:
             .replace("__NOGEM__", str(no_gem))
             .replace("__TELSTAT__", tel_stat())
             .replace("__NOTHER__", f"{len(OTHER):,}".replace(",", "\u202f"))
-            .replace("__NAUTH__", f"{len(AUTH):,}".replace(",", "\u202f"))
+            .replace("__NAUTHOK__", str(n_ok := sum(v.startswith("geprüft|") for v in AUTH.values())))
+            .replace("__NAUTH__", f"{len(AUTH) - n_ok:,}".replace(",", "\u202f"))
             .replace("__REPO__", REPO_URL)
             .replace("__DATE__", date.today().strftime("%d.%m.%Y")))
     args.out.parent.mkdir(parents=True, exist_ok=True)

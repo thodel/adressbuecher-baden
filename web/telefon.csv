@@ -22,7 +22,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1900-berufe-047-010,wahrscheinlich,1912,"Merkel, F.",,1.79,,ptt:P-260-1_2b_1912:8775,ed4b1e38480,
 1900-berufe-047-011,wahrscheinlich,1900,"Vogt, Th.",Martinsberg,,,ptt:P-260-1_Aarau_1900:1002,e065919d203,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1900_0069.jp2/full/max/0/default.jpg
 1900-berufe-047-023,sicher,1900,"Zingg, Th.",Weite Gasse,,,ptt:P-260-1_Aarau_1900:1029,e2e35abb4da,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1900_0070.jp2/full/max/0/default.jpg
-1900-berufe-047-024,wahrscheinlich,1900,"Jäger, J.",Bruggerstraße,,,ptt:P-260-1_Aarau_1900:884,ed050baf525,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1900_0065.jp2/full/max/0/default.jpg
+1900-berufe-047-024,wahrscheinlich,1900,"Jäger, J.",Bruggerstraße,,,ptt:P-260-1_Aarau_1900:884,e026b3fc2bf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1900_0065.jp2/full/max/0/default.jpg
 1900-berufe-047-026,wahrscheinlich,1900,"Wanner, O.",Bruggerstraße,,,ptt:P-260-1_Aarau_1900:1006,e2748075ca0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1900_0069.jp2/full/max/0/default.jpg
 1900-berufe-047-043,sicher,1900,"Nieriker, E. u. P.",Badstraße,,,ptt:P-260-1_Aarau_1900:941,e826144cdaa,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1900_0067.jp2/full/max/0/default.jpg
 1900-berufe-048-029,sicher,1902,Ciocarelli & Link,Mellingerstrasse,,,ptt:P-260-1_Aarau_1902:574,edf8a55c1de,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1902_0030.jp2/full/max/0/default.jpg
@@ -124,7 +124,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1910-berufe-129-015,nummer,1910,"Oederlin, E. & Cie.",,76,76,ptt:P-260-1_Aarau_1910:1020,e2238e8b156,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0075.jp2/full/max/0/default.jpg
 1910-berufe-129-018,nummer,1910,Höchli-Frey,Badstraße,1.29,129,ptt:P-260-1_Aarau_1910:922,e2d2f58eed5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
 1910-berufe-129-024,nummer,1910,"Zingg, Th.",Badstraße,357,357,ptt:P-260-1_Aarau_1910:1125,ea3fa5775bc,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0077.jp2/full/max/0/default.jpg
-1910-berufe-129-026,nummer,1910,"Jäger, J.",Bruggerstraße,190,190,ptt:P-260-1_Aarau_1910:941,ed050baf525,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
+1910-berufe-129-026,nummer,1910,"Jäger, J.",Bruggerstraße,190,190,ptt:P-260-1_Aarau_1910:941,e026b3fc2bf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
 1910-berufe-129-028,nummer,1911,"Umbricht, J. L.",,2.80,280,ptt:P-260-1_2b_1911:6731,e75e3e1de7e,
 1910-berufe-129-029,nummer,1910,"Wanner, O.",Bruggerstraße,8,8,ptt:P-260-1_Aarau_1910:1106,e2748075ca0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0077.jp2/full/max/0/default.jpg
 1910-berufe-129-032,nummer,1910,"Doppler, Gebr.",Badstraße,3.47,347,ptt:P-260-1_Aarau_1910:855,e1886cf2e03,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0071.jp2/full/max/0/default.jpg
@@ -153,13 +153,13 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1910-berufe-133-020,nummer,1910,Reinle & Bolliger,Weite Gasse,2.64,264,ptt:P-260-1_Aarau_1910:1030,e93204404a6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0075.jp2/full/max/0/default.jpg
 1910-berufe-133-023,wahrscheinlich,1900,"Egloff, Julius",,,,ptt:P-260-1_Aarau_1900:794,ee1bf417f18,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1900_0062.jp2/full/max/0/default.jpg
 1910-berufe-133-026,nummer,1910,Elektrizitätsgesellschaft Baden A.-G.,Badstraße,43,43,ptt:P-260-1_Aarau_1910:860,ef0579a6b05,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0071.jp2/full/max/0/default.jpg
-1910-berufe-133-027,nummer,1910,"Meier, Robert",Badstraße,3.38,338,ptt:P-260-1_Aarau_1910:1006,e74f4bf4f5c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0074.jp2/full/max/0/default.jpg
+1910-berufe-133-027,nummer,1910,"Meier, Robert",Badstraße,3.38,338,ptt:P-260-1_Aarau_1910:1006,e630f29535c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0074.jp2/full/max/0/default.jpg
 1910-berufe-133-028,möglich,1911,"Motor, A.-G.",,93,,ptt:P-260-1_2b_1911:6635,eb83206aa07,
 1910-berufe-133-030,nummer,1910,Elektrizitätsgesellschaft Baden A.-G.,Badstraße,43,43,ptt:P-260-1_Aarau_1910:860,ef0579a6b05,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0071.jp2/full/max/0/default.jpg
 1910-berufe-133-037,nummer,1911,"Merker & Co., Blech- und Lakiwaren-fabrik",,17,17,ptt:P-260-1_2b_1911:6630,e15ab954254,
 1910-berufe-133-038,nummer,1910,Gottmann,Vorstadt,1.12,112,ptt:P-260-1_Aarau_1910:890,e0d21c2f7c7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0071.jp2/full/max/0/default.jpg
 1910-berufe-134-003,nummer,1910,"Bollag, Dr. A.",Cordulaplatz,52,52,ptt:P-260-1_Aarau_1910:817,eb337c215c1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0070.jp2/full/max/0/default.jpg
-1910-berufe-134-005,nummer,1910,"Guggenheim, E.",Bahnhofweg,1.02,102,ptt:P-260-1_Aarau_1910:892,eb413f74ab6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
+1910-berufe-134-005,nummer,1910,"Guggenheim, E.",Bahnhofweg,1.02,102,ptt:P-260-1_Aarau_1910:892,eb98319a3ae,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
 1910-berufe-134-006,nummer,1910,"Haller, O.",Dynamostraße,3.66,366,ptt:P-260-1_Aarau_1910:902,e280f3a7e9f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
 1910-berufe-134-013,nummer,1910,"Senn, Dr. R.",Parkstraße,1.67,167,ptt:P-260-1_Aarau_1910:1070,e8ed167039c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0076.jp2/full/max/0/default.jpg
 1910-berufe-134-014,nummer,1910,"Voser, J.",Zürcherstraße,2.67,267,ptt:P-260-1_Aarau_1910:1102,e47604a0605,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0076.jp2/full/max/0/default.jpg
@@ -212,7 +212,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1910-berufe-142-004,nummer,1910,Spörri & Widmer,,91,91,ptt:P-260-1_Aarau_1910:1074,ebca5c4ea41,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0076.jp2/full/max/0/default.jpg
 1910-berufe-142-032,nummer,1910,"Achermann-Fricker, F. J.",Badstraße,1.52,152,ptt:P-260-1_Aarau_1910:789,e23dedcbbe5,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0069.jp2/full/max/0/default.jpg
 1910-berufe-142-038,nummer,1910,"Guggenheim, L.",Schloßbergplatz,2.31,231,ptt:P-260-1_Aarau_1910:894,e95ef6e8f89,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
-1910-berufe-142-039,nummer,1910,"Guggenheim, W. & B.",Vorstadt,1.77,177,ptt:P-260-1_Aarau_1910:895,e446eaa1055,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
+1910-berufe-142-039,nummer,1910,"Guggenheim, W. & B.",Vorstadt,1.77,177,ptt:P-260-1_Aarau_1910:895,efb59d95cc8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
 1910-berufe-142-043,nummer,1910,Heimgartner & Cie,Badstraße,48,48,ptt:P-260-1_Aarau_1910:912,e16437091f0,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
 1910-berufe-142-044,nummer,1910,Lang & Co.,Schloßberg,13,13,ptt:P-260-1_Aarau_1910:977,e578da7c40f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0074.jp2/full/max/0/default.jpg
 1910-berufe-142-045,nummer,1910,"Laube, A. & E.",Badstraße,42,42,ptt:P-260-1_Aarau_1910:979,eacf45cb426,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0074.jp2/full/max/0/default.jpg
@@ -242,7 +242,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1910-berufe-146-036,nummer,1910,Strittmatter & Schellenberg,Parkstraße,2.54,254,ptt:P-260-1_Aarau_1910:1084,eaf7f586056,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0076.jp2/full/max/0/default.jpg
 1910-berufe-146-037,wahrscheinlich,1910,"Willi, E.",,2.05,,ptt:P-260-1_Aarau_1910:1151,e34715aa497,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0078.jp2/full/max/0/default.jpg
 1910-berufe-146-041,nummer,1910,"Sacher, S.",Badstraße,3.59,359,ptt:P-260-1_Aarau_1910:1040,ec10340c3f2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0075.jp2/full/max/0/default.jpg
-1910-berufe-146-055,nummer,1910,"Bopp, J. J.",Bruggerstraße,326,326,ptt:P-260-1_Aarau_1910:819,ee7ffed3311,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0070.jp2/full/max/0/default.jpg
+1910-berufe-146-055,nummer,1910,"Bopp, J. J.",Bruggerstraße,326,326,ptt:P-260-1_Aarau_1910:819,e6211909c23,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0070.jp2/full/max/0/default.jpg
 1910-berufe-146-057,nummer,1910,Herzog & Humbel,Schloßbergplatz,2.68,268,ptt:P-260-1_Aarau_1910:917,e2d7f4cb89c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
 1910-berufe-146-058,nummer,1911,"Meyer-Müller, R.",,3.13,313,ptt:P-260-1_2b_1911:6633,e63ac19d3bb,
 1910-berufe-146-059,nummer,1910,"Wyler, Gebr.",Theaterplatz,308,308,ptt:P-260-1_Aarau_1910:1118,eaeb455e92d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0077.jp2/full/max/0/default.jpg
@@ -275,7 +275,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1910-berufe-152-048,nummer,1910,"Ledergerber-Borsinger, Frau M.",Badstraße,3.58,358,ptt:P-260-1_Aarau_1910:983,e973d030d68,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0074.jp2/full/max/0/default.jpg
 1910-berufe-152-049,nummer,1910,"Sacher, S.",Badstraße,3.59,359,ptt:P-260-1_Aarau_1910:1040,ec10340c3f2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0075.jp2/full/max/0/default.jpg
 1910-berufe-152-052,nummer,1910,Wegmann & Co.,,65,65,ptt:P-260-1_Aarau_1910:1108,e6a2bd5533f,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0077.jp2/full/max/0/default.jpg
-1910-berufe-153-015,nummer,1910,"Kaufmann, J.",Mellingerstraße,40,40,ptt:P-260-1_Aarau_1910:948,edade94fece,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
+1910-berufe-153-015,nummer,1910,"Kaufmann, J.",Mellingerstraße,40,40,ptt:P-260-1_Aarau_1910:948,edd724e4d09,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
 1910-berufe-153-020,nummer,1911,"Küpper, Ed.",,3.37,337,ptt:P-260-1_2b_1911:6592,e1c5c51a4be,
 1910-berufe-153-051,nummer,1910,"Burger, Geschwister",Bruggerstraße,334,334,ptt:P-260-1_Aarau_1910:841,ea20bf7f816,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0070.jp2/full/max/0/default.jpg
 1910-berufe-153-054,nummer,1910,"Fastenrath, W.",,2.66,266,ptt:P-260-1_Aarau_1910:869,edc83fcee99,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0071.jp2/full/max/0/default.jpg
@@ -423,8 +423,9 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1910-einwohner-036-028,nummer,1910,"Bölsterli, Otto",Mellingerstraße,150,150,ptt:P-260-1_Aarau_1910:816,e0ad958eb4e,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0070.jp2/full/max/0/default.jpg
 1910-einwohner-036-032,nummer,1910,"Bollag, Dr. A.",Cordulaplatz,52,52,ptt:P-260-1_Aarau_1910:817,eb337c215c1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0070.jp2/full/max/0/default.jpg
 1910-einwohner-036-047,nummer,1910,"Bolliger-Ackermann, A.",Dynamostraße,193,193,ptt:P-260-1_Aarau_1910:818,e6992fc280a,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0070.jp2/full/max/0/default.jpg
-1910-einwohner-036-061,nummer,1910,"Bopp, J. J.",Bruggerstraße,326,326,ptt:P-260-1_Aarau_1910:819,ee7ffed3311,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0070.jp2/full/max/0/default.jpg
+1910-einwohner-036-061,nummer,1910,"Bopp, J. J.",Bruggerstraße,326,326,ptt:P-260-1_Aarau_1910:819,e6211909c23,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0070.jp2/full/max/0/default.jpg
 1910-einwohner-037-003,wahrscheinlich,1910,"Borsinger, J.",,64,,ptt:P-260-1_Aarau_1910:820,ecba7cb5035,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0070.jp2/full/max/0/default.jpg
+1910-einwohner-037-006,wahrscheinlich,1910,"Borsinger-Walser, M.",,69,,ptt:P-260-1_Aarau_1910:823,e68454e2642,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0070.jp2/full/max/0/default.jpg
 1910-einwohner-037-016,nummer,1910,Bosshard,Mäderstraße,350,350,ptt:P-260-1_Aarau_1910:824,e8e4c8293e1,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0070.jp2/full/max/0/default.jpg
 1910-einwohner-037-020,nummer,1910,"Boveri, W.",,106,106,ptt:P-260-1_Aarau_1910:825,e96cfde233c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0070.jp2/full/max/0/default.jpg
 1910-einwohner-037-026,nummer,1910,"Bräm, J.",Mittlere Gasse,169,169,ptt:P-260-1_Aarau_1910:827,e5b666c9664,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0070.jp2/full/max/0/default.jpg
@@ -479,9 +480,9 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1910-einwohner-045-001,nummer,1911,"Gläser, Fr.",,2.40,240,ptt:P-260-1_2b_1911:6506,e8e847a2c2c,
 1910-einwohner-045-028,nummer,1910,Gottmann,Vorstadt,1.12,112,ptt:P-260-1_Aarau_1910:890,e0d21c2f7c7,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0071.jp2/full/max/0/default.jpg
 1910-einwohner-046-031,nummer,1910,"Guggenheim, J.",Theaterplatz,2.39,239,ptt:P-260-1_Aarau_1910:893,e25ee910644,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
-1910-einwohner-046-041,nummer,1910,"Guggenheim, E.",Bahnhofweg,1.02,102,ptt:P-260-1_Aarau_1910:892,eb413f74ab6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
+1910-einwohner-046-041,nummer,1910,"Guggenheim, E.",Bahnhofweg,1.02,102,ptt:P-260-1_Aarau_1910:892,eb98319a3ae,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
 1910-einwohner-046-043,nummer,1910,"Guggenheim, L.",Schloßbergplatz,2.31,231,ptt:P-260-1_Aarau_1910:894,e95ef6e8f89,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
-1910-einwohner-046-044,nummer,1910,"Guggenheim, W. & B.",Vorstadt,1.77,177,ptt:P-260-1_Aarau_1910:895,e446eaa1055,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
+1910-einwohner-046-044,nummer,1910,"Guggenheim, W. & B.",Vorstadt,1.77,177,ptt:P-260-1_Aarau_1910:895,efb59d95cc8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
 1910-einwohner-046-048,nummer,1910,Gugolz-Gyr,,78,78,ptt:P-260-1_Aarau_1910:896,e4c5fbe34af,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
 1910-einwohner-047-031,wahrscheinlich,1904,"Hafen, W.",,,75,ptt:P-260-1_Aarau_1904:654,e66fcae21e8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1904_0036.jp2/full/max/0/default.jpg
 1910-einwohner-047-046,nummer,1910,Hahn's J. Erben,Theaterplatz,1.95,195,ptt:P-260-1_Aarau_1910:901,eb32007c0e8,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
@@ -509,13 +510,13 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1910-einwohner-049-053,nummer,1910,"Hönig-Baumann, C.",Burghaldenstraße,2.93,293,ptt:P-260-1_Aarau_1910:923,e5eb42a0615,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0072.jp2/full/max/0/default.jpg
 1910-einwohner-050-052,nummer,1910,"Hübscher, A.",Bruggerstraße,94,94,ptt:P-260-1_Aarau_1910:939,e5bfcd686af,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
 1910-einwohner-051-002,nummer,1910,"Humbel, Robert",Badstraße,50,50,ptt:P-260-1_Aarau_1910:940,ef779cde5bd,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
-1910-einwohner-051-016,nummer,1910,"Jäger, J.",Bruggerstraße,190,190,ptt:P-260-1_Aarau_1910:941,ed050baf525,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
+1910-einwohner-051-016,nummer,1910,"Jäger, J.",Bruggerstraße,190,190,ptt:P-260-1_Aarau_1910:941,e026b3fc2bf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
 1910-einwohner-051-024,nummer,1910,Jann,Römerstraße,210,210,ptt:P-260-1_Aarau_1910:942,ea204d80280,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
 1910-einwohner-051-030,nummer,1910,"Jetzer, W.",Rathausgasse,47,47,ptt:P-260-1_Aarau_1910:943,e14fce47006,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
 1910-einwohner-051-044,nummer,1910,"Joos, J.",,9,9,ptt:P-260-1_Aarau_1910:944,e812c429c64,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
 1910-einwohner-052-014,sicher,1914,"Kappeler, Franz",,2.92,,ptt:P-260-1_2b_1914:9680,ee4cd754fc5,
 1910-einwohner-052-018,nummer,1910,"Kappeler, Otto",Weite Gasse,217,217,ptt:P-260-1_Aarau_1910:946,e2299dfb3df,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
-1910-einwohner-052-035,nummer,1910,"Kaufmann, J.",Mellingerstraße,40,40,ptt:P-260-1_Aarau_1910:948,edade94fece,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
+1910-einwohner-052-035,nummer,1910,"Kaufmann, J.",Mellingerstraße,40,40,ptt:P-260-1_Aarau_1910:948,edd724e4d09,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
 1910-einwohner-052-036,nummer,1910,"Kaufmann, J. A.",Weite Gasse,327,327,ptt:P-260-1_Aarau_1910:947,e530068913c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
 1910-einwohner-052-042,nummer,1910,Keller-Erne,Bahnhofplatz,363,363,ptt:P-260-1_Aarau_1910:951,eb809175529,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
 1910-einwohner-052-051,nummer,1910,"Keller, A.",Badstraße,20,20,ptt:P-260-1_Aarau_1910:949,e834aa773aa,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0073.jp2/full/max/0/default.jpg
@@ -560,7 +561,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1910-einwohner-058-061,nummer,1910,"Meier, J.",Gstühl,1.27,127,ptt:P-260-1_Aarau_1910:1004,e4712160b45,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0074.jp2/full/max/0/default.jpg
 1910-einwohner-059-003,sicher,1912,"Meyer & Cie., Rathausgasse",,3.94,,ptt:P-260-1_2b_1912:8782,e0369e37f97,
 1910-einwohner-059-009,wahrscheinlich,1911,"Meyer, Julius",,1.09,109,ptt:P-260-1_2b_1911:6632,e7a07cb847b,
-1910-einwohner-059-017,nummer,1910,"Meier, Robert",Badstraße,3.38,338,ptt:P-260-1_Aarau_1910:1006,e74f4bf4f5c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0074.jp2/full/max/0/default.jpg
+1910-einwohner-059-017,nummer,1910,"Meier, Robert",Badstraße,3.38,338,ptt:P-260-1_Aarau_1910:1006,e630f29535c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Aarau_1910_0074.jp2/full/max/0/default.jpg
 1910-einwohner-059-029,nummer,1911,"Merker, F.",,1.79,179,ptt:P-260-1_2b_1911:6628,ed3cf8c0352,
 1910-einwohner-059-031,nummer,1911,"Merker & Co., Blech- und Lakiwaren-fabrik",,17,17,ptt:P-260-1_2b_1911:6630,e15ab954254,
 1910-einwohner-059-050,nummer,1911,"Meyer, J.",,36,36,ptt:P-260-1_2b_1911:6631,e642c95b2f1,
