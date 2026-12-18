@@ -26,7 +26,7 @@ Telefonbüchern und den anderen Adressbüchern verknüpft werden.
   - `telefon.csv` (`scripts/80_telefon.py --vs …`): Einträge mit ☎ → PTT-Telefonbuch (gedruckte Nummer + Name,
     sonst Verknüpfung von Vernetzte Schweiz), mit Link auf die Person und das Seitenbild; Commit in `telefon_source.txt`.
   - `baende.csv` (`scripts/81_baende.py`): dieselbe Person im anderen Band. Seit 18.12.2026 prüft `scripts/baende_netz.py` jeden
-    Verweis (wie in Zürich, braucht numpy): 658 → 578; `data/csv/33_paare.csv` ist noch aus den alten Verweisen (Vernetzte Schweiz ist darauf gepinnt).
+    Verweis (wie in Zürich, braucht numpy): 658 → 578; `data/csv/33_paare.csv` daraus neu gerechnet.
   - `normdaten.csv` (`scripts/82_normdaten.py --vs …`): geprüfte Verknüpfungen (aus `10_authority_links.csv`) und
     ungeprüfte Kandidaten aus HLS und Wikidata; die Stufe sagt, was es ist.
   - `geo/` (`scripts/10_geo.py`): Strassen nach OpenStreetMap (Nominatim, Cache in `geo/nominatim_cache.json`), Gemeinden aus den Telefonbuch-Daten.
